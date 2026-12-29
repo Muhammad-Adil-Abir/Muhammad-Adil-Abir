@@ -1,4 +1,3 @@
-
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="796" viewBox="0 0 1280 796" role="img" aria-label="Selected work">
   <title>Selected work</title>
 
@@ -141,7 +140,7 @@
       </text>
     </g>
 
-    <!-- W-03 FACEBOOK CLONE -->
+    <!-- W-03 MELODIFY -->
     <g class="fu" style="animation-delay:.39s">
       <rect x="40" y="278" width="590" height="218" rx="16"
         fill="#121215" stroke="#26262c"/>
@@ -154,17 +153,17 @@
         fill="none" stroke="#34343b"/>
       <text x="566.1" y="317.5" class="status">PRIVATE</text>
 
-      <text x="68" y="370" class="heading">Facebook Clone</text>
+      <text x="68" y="370" class="heading">Melodify</text>
 
       <text x="68" y="404" class="description">
-        A Facebook interface rebuilt from scratch while learning the fundamentals of
+        A music streaming platform designed to bring your favorite music
       </text>
       <text x="68" y="426" class="description">
-        the web.
+        together in one place.
       </text>
 
       <rect x="68" y="444" width="534" height="1" fill="#232328"/>
-      <text x="68" y="472" class="meta">WEB FUNDAMENTALS</text>
+      <text x="68" y="472" class="meta">MELODIFY</text>
     </g>
 
     <!-- W-04 CODEWITHABIR -->
